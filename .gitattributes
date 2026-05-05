@@ -1,0 +1,25 @@
+# Preserve TouchDesigner expanded source formats.
+.gitattributes text eol=lf
+*.tox binary
+*.toe binary
+*.text binary
+*.table binary
+*.chop binary
+*.beat binary
+*.lod binary
+
+*.n text eol=lf
+*.parm text eol=lf
+*.cparm text eol=lf
+*.panel text eol=lf
+*.toc text eol=lf
+*.replicator text eol=lf
+.build text eol=lf
+.start text eol=lf
+.grps text eol=lf
+.root text eol=lf
+.application text eol=lf
+
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
